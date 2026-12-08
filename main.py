@@ -1,5 +1,12 @@
 import os
 
+# The memecoin pitch: an invented coin, pitched straight-faced.
+# $NAP pays you to do nothing, which is the whole joke.
+# Hold it and sleep on it are the same instruction twice.
+# The chart rested too gives the coin a personality.
+# No real coin is promoted; the name and line are the entry.
+# One sentence, under the 160 character gate.
+
 LINE = (
     "$NAP is the first memecoin that pays you to do nothing: hold it, "
     "sleep on it, and wake up to find the chart rested too."
